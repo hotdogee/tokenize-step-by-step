@@ -12,8 +12,8 @@
     "./format/__tests__/*": null
   },
   "devDependencies": {
-    "@huggingface/tokenizers": "0.2.0",
-    "fast-check": "4.10.2",
-    "gpt-tokenizer": "4.1.0"
+    "@huggingface/tokenizers": "0.3.0",
+    "fast-check": "5.0.1",
+    "gpt-tokenizer": "4.1.2"
   }
 }
